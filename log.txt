@@ -1,7 +1,7 @@
-GHSA-6j45-w2wp-gg6g
-GHSA-f5rx-pv38-28f9
-GHSA-m735-6r63-9h7q
-GHSA-82ww-mx23-fmq6
+GHSA-gxhm-8569-26mq
+GHSA-479r-gv45-rqj9
+GHSA-xv5j-cwgj-22r4
+GHSA-4pxc-9x5p-39fc
 GHSA-fcw5-h6vw-hqqh
 GHSA-wwxm-35r5-c6vw
 GHSA-88pj-cgpg-492r
