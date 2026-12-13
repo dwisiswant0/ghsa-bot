@@ -1,4 +1,4 @@
-GHSA-gxhm-8569-26mq
+GHSA-4jrm-58g5-fxfv
 GHSA-479r-gv45-rqj9
 GHSA-xv5j-cwgj-22r4
 GHSA-4pxc-9x5p-39fc
