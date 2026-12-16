@@ -1,9 +1,9 @@
-GHSA-cq3q-3qc2-2cpx
-GHSA-479r-gv45-rqj9
-GHSA-xv5j-cwgj-22r4
-GHSA-4pxc-9x5p-39fc
-GHSA-fcw5-h6vw-hqqh
-GHSA-wwxm-35r5-c6vw
+GHSA-rfgr-cjwv-66j6
+GHSA-9q2g-22gh-hmgg
+GHSA-c59h-fq4p-r36r
+GHSA-jj2p-32j7-whj2
+GHSA-2mw9-3rwf-qwcg
+GHSA-27g4-8gfp-mm2j
 GHSA-88pj-cgpg-492r
 GHSA-c84m-p8px-4wpx
 GHSA-qfq7-8jgh-2272
