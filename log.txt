@@ -1,5 +1,5 @@
-GHSA-x786-6gw9-p85p
-GHSA-v8x5-rchq-jr47
+GHSA-r86g-382c-jjp2
+GHSA-7574-87vg-px7c
 GHSA-qc22-rmgc-vg94
 GHSA-v267-gpq6-pvhv
 GHSA-984c-w4rc-mv87
