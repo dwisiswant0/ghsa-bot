@@ -1,5 +1,5 @@
-GHSA-wm65-64rq-rh8r
-GHSA-wppr-qmp4-w627
+GHSA-4pqj-3c56-5fqq
+GHSA-crg9-c62w-j2p5
 GHSA-q9j5-4xr6-xqqw
 GHSA-8xxh-v4vc-qvm4
 GHSA-4wvr-f35r-f8w4
