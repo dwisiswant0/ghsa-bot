@@ -1,6 +1,6 @@
-GHSA-25qv-j4h4-x525
-GHSA-4v6q-hvv7-49h9
-GHSA-86xc-wrr9-xmmq
+GHSA-gf9w-p28v-g2cc
+GHSA-w9q8-q27m-pgqx
+GHSA-wh4r-fjr5-fj52
 GHSA-cpqq-22v3-2wfm
 GHSA-r8xv-p3w3-58q4
 GHSA-ph72-6qx5-m2gq
